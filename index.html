@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>&#272;o&#224;n C&#244;ng Vi&#7879;t - Business Analyst Intern</title>
+  <meta name="description" content="Đoàn Công Việt – IT Business Analyst Intern portfolio showcasing requirements analysis, BRD/SRS documentation, system modeling, UI/UX wireframing, and hands-on software projects." />
+  <title>Đoàn Công Việt – IT Business Analyst Intern</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2322BBEA'/%3E%3Cstop offset='100%25' stop-color='%23FF9933'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='Arial,sans-serif' font-weight='800' font-size='22'%3EDCV%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -15,36 +17,39 @@
   <!-- ============================================================
        NAVBAR
   ============================================================ -->
-  <nav id="navbar">
+  <nav id="navbar" aria-label="Main navigation">
     <div class="container">
       <div class="nav-inner">
         <a href="#hero" class="nav-logo">DCV.</a>
         <ul class="nav-links">
           <li><a href="#about">About</a></li>
           <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
           <li><a href="#projects">Projects</a></li>
-          <li><a href="#education">Education</a></li>
+          <li><a href="#ba-documentation">BA Docs</a></li>
           <li><a href="#activities">Activities</a></li>
           <li><a href="#certificates">Certificates</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
-        <div style="display:flex;align-items:center;gap:12px;">
-          <button id="theme-toggle" aria-label="Toggle theme">&#127769;</button>
-          <div id="hamburger" aria-label="Menu" role="button" tabindex="0">
+        <div class="nav-actions">
+          <button id="theme-toggle" type="button" aria-label="Toggle color theme">&#127769;</button>
+          <button id="hamburger" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-mobile">
             <span></span><span></span><span></span>
-          </div>
+          </button>
         </div>
       </div>
     </div>
   </nav>
 
   <!-- Mobile nav -->
-  <div class="nav-mobile" id="nav-mobile">
-    <button class="nav-mobile-close" id="nav-close">&times;</button>
+  <div class="nav-mobile" id="nav-mobile" aria-hidden="true">
+    <button class="nav-mobile-close" id="nav-close" type="button" aria-label="Close navigation menu">&times;</button>
+    <a href="#hero" class="nav-mobile-link">Home</a>
     <a href="#about" class="nav-mobile-link">About</a>
     <a href="#skills" class="nav-mobile-link">Skills</a>
+    <a href="#experience" class="nav-mobile-link">Experience</a>
     <a href="#projects" class="nav-mobile-link">Projects</a>
-    <a href="#education" class="nav-mobile-link">Education</a>
+    <a href="#ba-documentation" class="nav-mobile-link">BA Docs</a>
     <a href="#activities" class="nav-mobile-link">Activities</a>
     <a href="#certificates" class="nav-mobile-link">Certificates</a>
     <a href="#contact" class="nav-mobile-link">Contact</a>
@@ -58,60 +63,62 @@
     <div class="hero-blob hero-blob-1"></div>
     <div class="hero-blob hero-blob-2"></div>
 
-    <div class="container" style="position:relative;z-index:1;width:100%;">
-      <div style="display:flex;align-items:center;justify-content:space-between;gap:32px;">
+    <div class="container hero-container">
+      <div class="hero-layout">
         <div class="hero-content">
           <div class="hero-badge">
             <span class="hero-badge-dot"></span>
-            Available for Internship Opportunities
+            Available for IT Business Analyst Internships
           </div>
 
           <h1 class="hero-name">
             Hi, I'm<br>
-            <span class="accent">&#272;o&#224;n C&#244;ng Vi&#7879;t</span>
+            <span class="accent">Đoàn Công Việt</span>
           </h1>
 
           <div class="hero-role">
-            <span id="typing-text"></span><span id="typing-cursor"></span>
+            <span class="hero-role-primary">IT Business Analyst Intern</span>
+            <span class="hero-role-sep" aria-hidden="true">|</span>
+            <span class="hero-role-dynamic"><span id="typing-text">Bridging Business Needs and Technology</span><span id="typing-cursor"></span></span>
           </div>
 
           <p class="hero-tagline">
-            I build scalable and user-friendly web applications.
+            I analyze business requirements, understand user needs, and translate them into practical software solutions. With a background in Software Engineering and hands-on BA project experience, I aim to create user-centered and effective digital products.
           </p>
 
           <div class="hero-cta">
-            <a href="CV_DoanCongViet.pdf" download class="btn btn-download">
-              <i class="fa-solid fa-download"></i> T&#7843;i CV
+            <a href="CV_DoanCongViet.pdf" download="CV_DoanCongViet_IT_BA_Intern.pdf" class="btn btn-download">
+              <i class="fa-solid fa-download"></i> Download CV
             </a>
             <a href="#projects" class="btn btn-primary">
               <i class="fa-solid fa-folder-open"></i> View Projects
             </a>
-            <a href="#contact" class="btn btn-outline">
-              <i class="fa-solid fa-envelope"></i> Contact Me
+            <a href="#ba-documentation" class="btn btn-outline">
+              <i class="fa-solid fa-file-lines"></i> BA Deliverables
             </a>
           </div>
         </div>
 
-        <div class="hero-image" style="display: flex; justify-content: center; align-items: center; max-width: 280px; margin: 0 auto;">
-          <img src="images/avatar.jpg" alt="&#272;o&#224;n C&#244;ng Vi&#7879;t" style="width: 100%; aspect-ratio: 1; border-radius: 50%; object-fit: cover; border: 4px solid var(--blue); box-shadow: var(--shadow-lg);" />
+        <div class="hero-image">
+          <img src="images/avatar.jpg" alt="Đoàn Công Việt – IT Business Analyst Intern" />
         </div>
 
         <!-- Side socials (desktop) -->
         <div class="hero-socials">
-          <a href="https://github.com/congviet2201" target="_blank" class="hero-social-link" title="GitHub">
+          <a href="https://github.com/congviet2201" target="_blank" rel="noopener noreferrer" class="hero-social-link" title="GitHub" aria-label="GitHub">
             <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
           </a>
-          <a href="https://www.linkedin.com/in/doancongvietba/" target="_blank" class="hero-social-link" title="LinkedIn">
+          <a href="https://www.linkedin.com/in/doancongvietba/" target="_blank" rel="noopener noreferrer" class="hero-social-link" title="LinkedIn" aria-label="LinkedIn">
             <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
           </a>
-          <a href="mailto:viet.doan27@student.passerellesnumeriques.org" class="hero-social-link" title="Email">
+          <a href="mailto:viet.doan27@student.passerellesnumeriques.org" class="hero-social-link" title="Email" aria-label="Email">
             <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
           </a>
         </div>
       </div>
     </div>
 
-    <div class="scroll-indicator">
+    <div class="scroll-indicator" aria-hidden="true">
       <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
       <span>SCROLL</span>
     </div>
@@ -127,49 +134,61 @@
         <!-- Avatar column -->
         <div class="about-avatar-wrap reveal">
           <div class="about-avatar-box">
-            <img src="images/avatar.jpg" alt="&#272;o&#224;n C&#244;ng Vi&#7879;t" style="width: 100%; height: 100%; object-fit: cover; border-radius: 20px;" />
+            <img src="images/avatar.jpg" alt="Đoàn Công Việt" />
             <div class="about-avatar-deco"></div>
             <div class="about-avatar-deco2"></div>
           </div>
-          <div class="about-card about-card-1">&#128205; S&#417;n Tr&#224;, &#272;&#224; N&#7861;ng</div>
-          <div class="about-card about-card-2">&#127891; PNV Student</div>
+          <div class="about-card about-card-1">&#128205; Sơn Trà, Đà Nẵng</div>
+          <div class="about-card about-card-2">&#127891; 3rd-Year IT · PNV &amp; DNC</div>
         </div>
 
         <!-- Text column -->
         <div class="about-text reveal reveal-delay-1">
           <span class="tag">About Me</span>
-          <h2 class="section-title">Who am <span>I?</span></h2>
+          <h2 class="section-title">Connecting Business Needs &amp; <span>Software Solutions</span></h2>
 
           <p>
-            "My name is Doan Cong Viet, a second-year IT student at Passerelles Num&#233;riques Vietnam (PNV). I am looking for a Business Analyst Intern position to start my career. At PNV, I have been trained in both technical foundations and essential soft skills. This helps me become a resilient and adaptable person in the IT industry. I am ready to apply my knowledge to real projects and contribute to the team&#8217;s success."
+            I am <strong>Đoàn Công Việt</strong>, a 3rd-year Software Engineering student at <strong>Passerelles Numériques Vietnam (PNV)</strong> and <strong>Danang College (DNC)</strong>, focusing my career on <strong>IT Business Analysis</strong>. Through my corporate internship at T Architect and Visualization (TAV), academic software projects, and formal BA training at VTI Academy, I have practiced turning stakeholder goals and business pain points into clear, structured product requirements.
+          </p>
+
+          <p>
+            My hands-on BA experience covers requirement analysis, business process modeling (AS-IS/TO-BE), BRD and SRS documentation, user stories, use case modeling, product backlog prioritization, user flows, and Figma wireframing. Having a Software Engineering foundation in web development and relational databases enables me to collaborate smoothly with engineering teams, evaluate technical feasibility early, and continuously grow through real-world problem-solving.
           </p>
 
           <div class="about-info-grid">
             <div class="about-info-item">
-              <span class="about-info-label">Name</span>
-              <span class="about-info-value">&#272;o&#224;n C&#244;ng Vi&#7879;t</span>
+              <span class="about-info-label">Full Name</span>
+              <span class="about-info-value">Đoàn Công Việt</span>
             </div>
             <div class="about-info-item">
-              <span class="about-info-label">Role</span>
-              <span class="about-info-value">Business Analyst Intern</span>
+              <span class="about-info-label">Target Role</span>
+              <span class="about-info-value">IT Business Analyst Intern</span>
+            </div>
+            <div class="about-info-item">
+              <span class="about-info-label">Education</span>
+              <span class="about-info-value">PNV &amp; Danang College (2024 – 2027)</span>
             </div>
             <div class="about-info-item">
               <span class="about-info-label">Location</span>
-              <span class="about-info-value">S&#417;n Tr&#224;, &#272;&#224; N&#7861;ng</span>
+              <span class="about-info-value">Sơn Trà, Đà Nẵng</span>
             </div>
             <div class="about-info-item">
               <span class="about-info-label">Email</span>
               <span class="about-info-value">
-                <a href="mailto:viet.doan27@student.passerellesnumeriques.org">viet.doan27@...</a>
+                <a href="mailto:viet.doan27@student.passerellesnumeriques.org" title="viet.doan27@student.passerellesnumeriques.org">viet.doan27@student.passerellesnumeriques.org</a>
               </span>
             </div>
             <div class="about-info-item">
               <span class="about-info-label">Phone</span>
-              <span class="about-info-value"><a href="tel:0933145794">0933 145 794</a></span>
+              <span class="about-info-value"><a href="tel:+84792455240">+84 792 455 240</a></span>
             </div>
             <div class="about-info-item">
-              <span class="about-info-label">Status</span>
-              <span class="about-info-value" style="color:#22c55e;font-weight:600;">Open to Work &#10003;</span>
+              <span class="about-info-label">Languages</span>
+              <span class="about-info-value">English (B1) · Vietnamese (Native)</span>
+            </div>
+            <div class="about-info-item">
+              <span class="about-info-label">Availability</span>
+              <span class="about-info-value status-open">Open for Internship &#10003;</span>
             </div>
           </div>
         </div>
@@ -179,202 +198,792 @@
   </section>
 
   <!-- ============================================================
-       EDUCATION
-  ============================================================ -->
-  <section id="education" class="section">
-    <div class="container">
-      <span class="tag reveal">Education</span>
-      <h2 class="section-title reveal">Academic <span>Background</span></h2>
-      <p class="section-sub reveal">Where I've been learning and growing as a developer.</p>
-
-      <div class="reveal">
-        <div class="education-card">
-          <div class="edu-logo">&#127891;</div>
-          <div>
-            <div class="edu-school">Passerelles Num&#233;riques Vietnam</div>
-            <div class="edu-degree">Software Engineering - IT Student</div>
-            <div class="edu-period">
-              <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-              09/2024 - 10/2027 · &#272;&#224; N&#7861;ng
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       SKILLS
+       SKILLS (BA-FIRST HIERARCHY)
   ============================================================ -->
   <section id="skills" class="section">
     <div class="container">
-      <span class="tag reveal">Skills</span>
-      <h2 class="section-title reveal">What I <span>Know</span></h2>
-      <p class="section-sub reveal">A combination of technical expertise and strong soft skills built through hands-on projects and collaborative work.</p>
+      <span class="tag reveal">Skills &amp; Capabilities</span>
+      <h2 class="section-title reveal">Business Analysis First, <span>Tech-Enabled</span></h2>
+      <p class="section-sub reveal">Core Business Analysis competencies built through real deliverables, supported by design tools, software engineering knowledge, and collaborative soft skills.</p>
 
-      <div class="skills-layout">
-
-        <!-- Soft skills -->
-        <div class="reveal">
-          <div class="skill-cat-label">Soft Skills</div>
-          <div class="soft-skills-grid">
-            <div class="skill-chip"><i class="fa-solid fa-brain"></i> Self-Study</div>
-            <div class="skill-chip"><i class="fa-solid fa-users"></i> Teamwork</div>
-            <div class="skill-chip"><i class="fa-solid fa-comments"></i> Communication</div>
-            <div class="skill-chip"><i class="fa-solid fa-clock"></i> Time Management</div>
-            <div class="skill-chip"><i class="fa-solid fa-lightbulb"></i> Critical Thinking</div>
-          </div>
+      <!-- A. Business Analysis (Primary / Visually Dominant Tier) -->
+      <div class="skills-primary-block reveal">
+        <div class="skill-cat-label skill-cat-label--primary">
+          <i class="fa-solid fa-diagram-project"></i> Business Analysis (Core Focus)
         </div>
-
-        <!-- Technical skills -->
-        <div class="reveal reveal-delay-1">
-
-          <div class="skill-category">
-            <div class="skill-cat-label">Frontend</div>
-            <div class="skills-grid">
-              <div class="skill-card">
-                <i class="fa-brands fa-html5 skill-icon" style="color: #E34F26;"></i>
-                <span class="skill-name-text">HTML/CSS</span>
-              </div>
-              <div class="skill-card">
-                <i class="fa-brands fa-js skill-icon" style="color: #F7DF1E;"></i>
-                <span class="skill-name-text">JavaScript</span>
-              </div>
+        <div class="ba-skills-grid">
+          <div class="ba-skill-card">
+            <div class="ba-skill-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+            <div>
+              <h3>Requirements Analysis</h3>
+              <p>Eliciting user and stakeholder needs, defining functional &amp; non-functional requirements, business rules, and scope boundaries.</p>
             </div>
           </div>
-
-          <div class="skill-category">
-            <div class="skill-cat-label">Backend</div>
-            <div class="skills-grid">
-              <div class="skill-card orange">
-                <i class="fa-brands fa-php skill-icon" style="color: #777BB4;"></i>
-                <span class="skill-name-text">PHP</span>
-              </div>
-              <div class="skill-card orange">
-                <i class="fa-brands fa-laravel skill-icon" style="color: #FF2D20;"></i>
-                <span class="skill-name-text">Laravel</span>
-              </div>
+          <div class="ba-skill-card">
+            <div class="ba-skill-icon"><i class="fa-solid fa-file-contract"></i></div>
+            <div>
+              <h3>BRD &amp; SRS Documentation</h3>
+              <p>Authoring structured Business Requirements and Software Requirements Specifications with traceability matrices and open-item tracking.</p>
             </div>
           </div>
-
-          <div class="skill-category">
-            <div class="skill-cat-label">Database & Tools</div>
-            <div class="skills-grid">
-              <div class="skill-card green">
-                <i class="fa-solid fa-database skill-icon" style="color: #4479A1;"></i>
-                <span class="skill-name-text">MySQL</span>
-              </div>
-              <div class="skill-card green">
-                <i class="fa-brands fa-github skill-icon" style="color: var(--text);"></i>
-                <span class="skill-name-text">Git / GitHub</span>
-              </div>
+          <div class="ba-skill-card">
+            <div class="ba-skill-icon"><i class="fa-solid fa-list-check"></i></div>
+            <div>
+              <h3>User Stories &amp; Use Case Modeling</h3>
+              <p>Writing clear user stories, modeling Use Case Diagrams, and specifying basic, alternative, and exception flows.</p>
             </div>
           </div>
-
+          <div class="ba-skill-card">
+            <div class="ba-skill-icon"><i class="fa-solid fa-sitemap"></i></div>
+            <div>
+              <h3>Business Process &amp; System Analysis</h3>
+              <p>Analyzing AS-IS/TO-BE workflows, state transitions, role permission matrices, and conceptual entity relationships.</p>
+            </div>
+          </div>
+          <div class="ba-skill-card">
+            <div class="ba-skill-icon"><i class="fa-solid fa-layer-group"></i></div>
+            <div>
+              <h3>Product Backlog &amp; Prioritization</h3>
+              <p>Defining feature lists, prioritizing MVP deliverables with MoSCoW, and organizing development backlogs in Jira.</p>
+            </div>
+          </div>
+          <div class="ba-skill-card">
+            <div class="ba-skill-icon"><i class="fa-solid fa-object-group"></i></div>
+            <div>
+              <h3>User Flows, Wireframing &amp; Prototyping</h3>
+              <p>Translating functional needs into sitemaps, user journeys, low-fidelity wireframes, and responsive Figma prototypes.</p>
+            </div>
+          </div>
         </div>
       </div>
+
+      <!-- B. BA & Design Tools + C. Technical Skills (Supporting Tier) -->
+      <div class="skills-secondary-grid">
+
+        <!-- B. BA & Design Tools -->
+        <div class="skills-panel reveal">
+          <div class="skill-cat-label">BA &amp; Design Tools</div>
+          <div class="tool-list">
+            <div class="tool-item">
+              <div class="tool-item-icon blue"><i class="fa-brands fa-figma"></i></div>
+              <div>
+                <div class="tool-item-name">Figma</div>
+                <div class="tool-item-note">Wireframing, responsive UI layouts &amp; interactive prototypes</div>
+              </div>
+            </div>
+            <div class="tool-item">
+              <div class="tool-item-icon blue"><i class="fa-brands fa-jira"></i></div>
+              <div>
+                <div class="tool-item-name">Jira</div>
+                <div class="tool-item-note">Product backlog management, user stories &amp; issue tracking</div>
+              </div>
+            </div>
+            <div class="tool-item">
+              <div class="tool-item-icon orange"><i class="fa-solid fa-vr-cardboard"></i></div>
+              <div>
+                <div class="tool-item-name">Pano2VR</div>
+                <div class="tool-item-note">Interactive 360-degree virtual tour authoring &amp; web adaptation</div>
+              </div>
+            </div>
+            <div class="tool-item">
+              <div class="tool-item-icon green"><i class="fa-brands fa-github"></i></div>
+              <div>
+                <div class="tool-item-name">Git &amp; GitHub</div>
+                <div class="tool-item-note">Team collaboration, documentation &amp; source version tracking</div>
+              </div>
+            </div>
+            <div class="tool-item">
+              <div class="tool-item-icon blue"><i class="fa-solid fa-file-word"></i></div>
+              <div>
+                <div class="tool-item-name">Microsoft Office (Word / Excel)</div>
+                <div class="tool-item-note">BRD/SRS authoring, requirement tables &amp; structured reporting</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- C. Technical Foundation (Supporting, Compact) -->
+        <div class="skills-panel reveal reveal-delay-1">
+          <div class="skill-cat-label">Technical Foundation (Supporting)</div>
+          <p class="skills-panel-note">Software Engineering foundations that help me understand system architecture, data structures, and collaborate effectively with developers.</p>
+
+          <div class="tech-group">
+            <div class="tech-group-title">Frontend Development</div>
+            <div class="tech-pills">
+              <span class="tech-pill"><i class="fa-brands fa-html5" style="color:#E34F26;"></i> HTML</span>
+              <span class="tech-pill"><i class="fa-brands fa-css3-alt" style="color:#1572B6;"></i> CSS</span>
+              <span class="tech-pill"><i class="fa-brands fa-js" style="color:#D4A017;"></i> JavaScript</span>
+            </div>
+          </div>
+
+          <div class="tech-group">
+            <div class="tech-group-title">Backend Development</div>
+            <div class="tech-pills">
+              <span class="tech-pill"><i class="fa-brands fa-php" style="color:#777BB4;"></i> PHP (MVC Architecture)</span>
+            </div>
+          </div>
+
+          <div class="tech-group">
+            <div class="tech-group-title">Database &amp; Data Querying</div>
+            <div class="tech-pills">
+              <span class="tech-pill"><i class="fa-solid fa-database" style="color:#4479A1;"></i> MySQL</span>
+            </div>
+          </div>
+
+          <div class="tech-group">
+            <div class="tech-group-title">Development Workflow</div>
+            <div class="tech-pills">
+              <span class="tech-pill"><i class="fa-brands fa-git-alt" style="color:#F05032;"></i> Git / GitHub</span>
+              <span class="tech-pill"><i class="fa-solid fa-arrows-spin" style="color:var(--blue);"></i> Agile &amp; Scrum Basics</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- D. Soft Skills & Languages -->
+      <div class="skills-soft-block reveal">
+        <div class="skill-cat-label">Soft Skills &amp; Languages</div>
+        <div class="soft-skills-grid">
+          <div class="skill-chip"><i class="fa-solid fa-comments"></i> Stakeholder Communication</div>
+          <div class="skill-chip"><i class="fa-solid fa-users"></i> Teamwork &amp; Collaboration</div>
+          <div class="skill-chip"><i class="fa-solid fa-puzzle-piece"></i> Problem Solving</div>
+          <div class="skill-chip"><i class="fa-solid fa-lightbulb"></i> Critical Thinking</div>
+          <div class="skill-chip"><i class="fa-solid fa-clock"></i> Time Management</div>
+          <div class="skill-chip"><i class="fa-solid fa-people-group"></i> Leadership &amp; Coordination</div>
+          <div class="skill-chip"><i class="fa-solid fa-book-open-reader"></i> Continuous Learning</div>
+          <div class="skill-chip skill-chip--lang"><i class="fa-solid fa-language"></i> English (Intermediate – B1)</div>
+          <div class="skill-chip skill-chip--lang"><i class="fa-solid fa-globe"></i> Vietnamese (Native)</div>
+        </div>
+      </div>
+
     </div>
   </section>
 
   <!-- ============================================================
-       PROJECTS
+       EXPERIENCE & EDUCATION
+  ============================================================ -->
+  <section id="experience" class="section">
+    <div class="container">
+      <span class="tag reveal">Experience &amp; Education</span>
+      <h2 class="section-title reveal">Practical Experience &amp; <span>Background</span></h2>
+      <p class="section-sub reveal">Corporate internship experience clearly separated from university studies and specialized BA training.</p>
+
+      <!-- Corporate Internship Experience -->
+      <div class="exp-block reveal">
+        <div class="skill-cat-label">Corporate Internship Experience</div>
+        <div class="experience-card">
+          <div class="exp-header">
+            <div class="exp-title-wrap">
+              <div class="exp-logo"><i class="fa-solid fa-briefcase"></i></div>
+              <div>
+                <h3 class="exp-role">Business Analyst &amp; UI Designer Intern</h3>
+                <div class="exp-company">T Architect and Visualization (TAV)</div>
+              </div>
+            </div>
+            <div class="exp-badges">
+              <span class="edu-period">
+                <i class="fa-regular fa-calendar"></i> Jun 2026 – Aug 2026
+              </span>
+              <span class="eval-badge"><i class="fa-solid fa-award"></i> "Excellent" Internship Evaluation</span>
+            </div>
+          </div>
+
+          <p class="exp-summary">
+            Worked in a real corporate environment on two company digital products (<strong>TAV 360 Virtual Tour Web</strong> and <strong>TAV Official Website</strong>), aligning business objectives with responsive interface design and interactive web visualization.
+          </p>
+
+          <ul class="exp-bullets">
+            <li>Researched and implemented a 360-degree image viewer using <strong>Pano2VR</strong> to adapt to company business requirements.</li>
+            <li>Designed <strong>11 desktop and 10 mobile layouts in Figma</strong> for the 360 Virtual Tour Web to deliver a responsive, modern user experience across devices.</li>
+            <li>Conducted UI/UX research and created complete website prototypes for the <strong>TAV Official Website</strong> to improve brand identity and navigation.</li>
+            <li>Met all company and stakeholder requirements, completing the internship with an <strong>"Excellent"</strong> evaluation.</li>
+          </ul>
+
+          <div class="exp-footer-links">
+            <a href="https://tav-360-version.vercel.app/" target="_blank" rel="noopener noreferrer" class="inline-action-link">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> TAV 360 Live Demo
+            </a>
+            <a href="https://tav-figma.vercel.app/" target="_blank" rel="noopener noreferrer" class="inline-action-link">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> TAV Website Demo
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Academic Education & BA Training -->
+      <div class="exp-block reveal reveal-delay-1">
+        <div class="skill-cat-label">Education &amp; Professional BA Training</div>
+        <div class="edu-grid">
+          <div class="education-card">
+            <div class="edu-logo">&#127891;</div>
+            <div>
+              <span class="context-pill context-pill--academic">Academic Education</span>
+              <div class="edu-school">Passerelles Numériques Vietnam (PNV) &amp; Danang College (DNC)</div>
+              <div class="edu-degree">Diploma of Software Engineering · 3rd-Year IT Student</div>
+              <div class="edu-period">
+                <i class="fa-regular fa-calendar"></i> Oct 2024 – Oct 2027 · Đà Nẵng
+              </div>
+            </div>
+          </div>
+
+          <div class="education-card">
+            <div class="edu-logo"><i class="fa-solid fa-chart-line" style="color:var(--blue);"></i></div>
+            <div>
+              <span class="context-pill context-pill--coursework">BA Training &amp; Coursework</span>
+              <div class="edu-school">VTI Academy</div>
+              <div class="edu-degree">IT Business Analyst Course &amp; Final Capstone Project</div>
+              <p class="edu-desc">Practical BA training covering BRD, SRS, UML modeling, wireframing, and requirements traceability (<em>AI Interview Platform</em>).</p>
+              <div class="edu-period">
+                <i class="fa-regular fa-calendar"></i> Completed 11/2026
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PROJECTS (REORDERED FOR IT BA POSITIONING)
   ============================================================ -->
   <section id="projects" class="section">
     <div class="container">
-      <span class="tag reveal">Projects</span>
-      <h2 class="section-title reveal">Featured <span>Work</span></h2>
-      <p class="section-sub reveal">Real-world projects built to solve problems - from library systems to competitive challenge platforms.</p>
+      <span class="tag reveal">Featured Projects</span>
+      <h2 class="section-title reveal">BA &amp; Product <span>Case Studies</span></h2>
+      <p class="section-sub reveal">Ordered by relevance to IT Business Analysis — highlighting problem framing, requirement analysis, user flows, design translation, and practical delivery.</p>
 
-      <div class="projects-grid">
+      <div class="projects-grid projects-grid--ba">
 
-        <!-- Project 1: VAT Challenge HUB -->
-        <div class="project-card reveal">
-          <div class="project-header">
-            <div class="project-icon">&#127942;</div>
+        <!-- 01. VAT Challenge HUB -->
+        <article class="project-card project-card--detailed reveal">
+          <div class="project-top-bar">
+            <span class="project-number">01</span>
+            <span class="project-category">Business Analysis &amp; Product Development</span>
             <div class="project-links">
-              <a href="https://github.com/congviet2201/VAT_Challange_HUB" target="_blank" class="project-link-btn" title="GitHub">
-                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
-              </a>
-            </div>
-          </div>
-          <div class="project-name">VAT Challenge HUB</div>
-          <p class="project-desc">Acted as a Business Analyst with a strong IT orientation by initiating and refining the core product idea, analyzing user needs and business value, and helping shape the product direction. Defined key features, prepared and prioritized the product backlog, and also directly developed both frontend and backend functions to turn requirements into a working challenge management platform. Project progress and collaboration were managed through GitHub and Jira.</p>
-          <div class="project-stack">
-            <span class="stack-chip">Business Analysis</span>
-            <span class="stack-chip">Backlog Management</span>
-            <span class="stack-chip">Frontend Development</span>
-            <span class="stack-chip">Backend Development</span>
-            <span class="stack-chip">Jira</span>
-            <span class="stack-chip">GitHub</span>
-          </div>
-        </div>
-
-        <!-- Project 2: Room Rental Search -->
-        <div class="project-card reveal reveal-delay-1">
-          <div class="project-header">
-            <div class="project-icon" style="background:var(--orange-dim);">&#127968;</div>
-            <div class="project-links">
-              <a href="https://github.com/congviet2201/SQL---ROOM-RENTAL-SEARCH" target="_blank" class="project-link-btn" title="GitHub">
+              <a href="https://github.com/congviet2201/VAT_Challange_HUB" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="View GitHub Repository" aria-label="VAT Challenge HUB GitHub">
                 <i class="fa-brands fa-github"></i>
               </a>
             </div>
           </div>
-          <div class="project-name">Room Rental Search</div>
-          <p class="project-desc">Contributed as a BA-oriented IT member by analyzing rental market data to identify user preferences, common search behaviors, and market trends. Translated findings into business insights that supported feature prioritization, search logic design, and decision-making for a more user-focused room rental platform. The project source code and collaboration were managed on GitHub.</p>
-          <div class="project-stack">
-            <span class="stack-chip">Business Analysis</span>
-            <span class="stack-chip">Data Analysis</span>
-            <span class="stack-chip">GitHub</span>
-          </div>
-        </div>
 
-        <!-- Project 3: E-Commerce Project -->
-        <div class="project-card reveal reveal-delay-2">
-          <div class="project-header">
-            <div class="project-icon" style="background:rgba(34,197,94,0.1);">&#128722;</div>
+          <div class="project-title-row">
+            <div class="project-icon">&#127942;</div>
+            <div>
+              <h3 class="project-name">VAT Challenge HUB</h3>
+              <span class="project-context-label">Team Project · Product &amp; Backlog Ownership</span>
+            </div>
+          </div>
+
+          <div class="project-sections">
+            <div class="project-detail-block">
+              <div class="project-detail-label">Project Overview</div>
+              <p>A challenge management web platform designed to structure participant challenges and workflows, starting from core product ideation and business value alignment through working implementation.</p>
+            </div>
+
+            <div class="project-detail-block">
+              <div class="project-detail-label">My Responsibilities</div>
+              <ul class="project-bullets">
+                <li>Initiated and refined the core product concept by analyzing user needs and defining business value.</li>
+                <li>Identified core features and prioritized the Product Backlog in Jira to guide product decisions.</li>
+                <li>Translated business requirements into working frontend and backend features to verify delivery.</li>
+              </ul>
+            </div>
+
+            <div class="project-detail-block">
+              <div class="project-detail-label">BA Deliverables</div>
+              <p>Product concept &amp; value definition, prioritized feature list, and structured Product Backlog managed in Jira.</p>
+            </div>
+          </div>
+
+          <div class="project-footer">
+            <div class="project-stack">
+              <span class="stack-chip stack-chip--ba">Business Analysis</span>
+              <span class="stack-chip stack-chip--ba">Product Backlog</span>
+              <span class="stack-chip stack-chip--ba">Prioritization</span>
+              <span class="stack-chip">Jira</span>
+              <span class="stack-chip">GitHub</span>
+              <span class="stack-chip">Web Dev</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/congviet2201/VAT_Challange_HUB" target="_blank" rel="noopener noreferrer" class="inline-action-link">
+                <i class="fa-brands fa-github"></i> Repository
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 02. TAV 360 Virtual Tour Web -->
+        <article class="project-card project-card--detailed reveal reveal-delay-1">
+          <div class="project-top-bar">
+            <span class="project-number">02</span>
+            <span class="project-category">Business Analyst &amp; UI Designer Intern</span>
             <div class="project-links">
-              <a href="https://www.youtube.com/watch?v=gvr2_jch-vg" target="_blank" class="project-link-btn" title="YouTube">
+              <a href="https://tav-360-version.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="Live Demo" aria-label="TAV 360 Live Demo">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <a href="https://github.com/congviet2201/TAV-360-Version" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="View GitHub Repository" aria-label="TAV 360 GitHub">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="project-title-row">
+            <div class="project-icon" style="background:var(--orange-dim);">&#127760;</div>
+            <div>
+              <h3 class="project-name">TAV 360 Virtual Tour Web</h3>
+              <span class="project-context-label">Corporate Internship · T Architect and Visualization (TAV) · Jun – Aug 2026</span>
+            </div>
+          </div>
+
+          <div class="project-sections">
+            <div class="project-detail-block">
+              <div class="project-detail-label">Project Overview</div>
+              <p>Real-world corporate web project enabling interactive 360-degree architectural visualization across desktop and mobile devices, tailored to company presentation requirements.</p>
+            </div>
+
+            <div class="project-detail-block">
+              <div class="project-detail-label">My Responsibilities</div>
+              <ul class="project-bullets">
+                <li>Analyzed company requirements and adapted a 360-degree image viewer using <strong>Pano2VR</strong> for corporate use.</li>
+                <li>Translated functional navigation and viewing needs into <strong>11 desktop and 10 mobile layouts in Figma</strong>.</li>
+                <li>Delivered a responsive solution meeting all company expectations, earning an <strong>"Excellent"</strong> internship evaluation.</li>
+              </ul>
+            </div>
+
+            <div class="project-detail-block">
+              <div class="project-detail-label">BA &amp; Design Deliverables</div>
+              <p>21 responsive UI layouts in Figma (11 desktop, 10 mobile), Pano2VR 360° viewer integration, and stakeholder-aligned web interface.</p>
+            </div>
+          </div>
+
+          <div class="project-footer">
+            <div class="project-stack">
+              <span class="stack-chip stack-chip--ba">Requirement Alignment</span>
+              <span class="stack-chip stack-chip--ba">UI/UX Design</span>
+              <span class="stack-chip">Figma</span>
+              <span class="stack-chip">Pano2VR</span>
+              <span class="stack-chip">GitHub</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://tav-360-version.vercel.app/" target="_blank" rel="noopener noreferrer" class="inline-action-link">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+              </a>
+              <a href="https://github.com/congviet2201/TAV-360-Version" target="_blank" rel="noopener noreferrer" class="inline-action-link">
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 03. E-Commerce Platform -->
+        <article class="project-card project-card--detailed reveal">
+          <div class="project-top-bar">
+            <span class="project-number">03</span>
+            <span class="project-category">System Analysis &amp; UI/UX Design</span>
+            <div class="project-links">
+              <a href="https://www.youtube.com/watch?v=gvr2_jch-vg" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="Watch Project Demo on YouTube" aria-label="E-Commerce Platform Video Demo">
                 <i class="fa-brands fa-youtube"></i>
               </a>
             </div>
           </div>
-          <div class="project-name">E-Commerce Platform</div>
-          <p class="project-desc">Contributed as a Business Analyst in an IT-oriented role by taking responsibility for system analysis and UX/UI design, focusing on how business requirements translate into functional screens and user interactions. Defined user flows, designed wireframes for Profile, Checkout, and Order Tracking, and also developed selected application features and the Homepage to ensure the solution matched both user expectations and technical feasibility. Collaboration, issue management, and progress tracking were handled through GitHub and Jira.</p>
-          <div class="project-stack">
-            <span class="stack-chip">System Analysis</span>
-            <span class="stack-chip">UX/UI</span>
-            <span class="stack-chip">Feature Development</span>
-            <span class="stack-chip">Jira</span>
-            <span class="stack-chip">GitHub</span>
-          </div>
-        </div>
 
-        <!-- Project 4: Library Management -->
-        <div class="project-card reveal reveal-delay-3">
-          <div class="project-header">
-            <div class="project-icon" style="background:var(--blue-dim);">&#128218;</div>
+          <div class="project-title-row">
+            <div class="project-icon" style="background:rgba(34,197,94,0.12);">&#128722;</div>
+            <div>
+              <h3 class="project-name">E-Commerce Platform</h3>
+              <span class="project-context-label">Academic Project · Oct – Nov 2025</span>
+            </div>
+          </div>
+
+          <div class="project-sections">
+            <div class="project-detail-block">
+              <div class="project-detail-label">Project Overview</div>
+              <p>Online retail platform designed to support end-to-end customer shopping needs—from discovering and selecting products to checkout, order placement, order tracking, and profile management.</p>
+            </div>
+
+            <div class="project-detail-block">
+              <div class="project-detail-label">My Responsibilities</div>
+              <ul class="project-bullets">
+                <li><strong>Business Requirements:</strong> Analyzed core shopper journeys and mapped user needs to screen-level system functions.</li>
+                <li><strong>User Flow:</strong> Defined structured flows across Homepage, product browsing, Profile, Checkout, and Order Tracking.</li>
+                <li><strong>UI/UX Design &amp; Build:</strong> Created wireframes for Profile, Checkout, and Order Tracking, and built responsive UI modules to validate technical feasibility.</li>
+              </ul>
+            </div>
+
+            <div class="project-detail-block">
+              <div class="project-detail-label">BA &amp; Design Deliverables</div>
+              <p>Customer user flows, wireframes (Profile, Checkout, Order Tracking), responsive Homepage &amp; module prototypes, Jira task tracking.</p>
+            </div>
+          </div>
+
+          <div class="project-footer">
+            <div class="project-stack">
+              <span class="stack-chip stack-chip--ba">System Analysis</span>
+              <span class="stack-chip stack-chip--ba">User Flow</span>
+              <span class="stack-chip stack-chip--ba">Wireframing</span>
+              <span class="stack-chip">HTML/CSS/JS</span>
+              <span class="stack-chip">Jira</span>
+              <span class="stack-chip">GitHub</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://www.youtube.com/watch?v=gvr2_jch-vg" target="_blank" rel="noopener noreferrer" class="inline-action-link">
+                <i class="fa-brands fa-youtube"></i> Watch Demo
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 04. Library Management System -->
+        <article class="project-card project-card--detailed reveal reveal-delay-1">
+          <div class="project-top-bar">
+            <span class="project-number">04</span>
+            <span class="project-category">Requirement Analysis &amp; Software Development</span>
             <div class="project-links">
-              <a href="https://github.com/ThuyTrang27/library_management_project" target="_blank" class="project-link-btn" title="GitHub">
+              <a href="https://github.com/ThuyTrang27/library_management_project" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="View GitHub Repository" aria-label="Library Management System GitHub">
                 <i class="fa-brands fa-github"></i>
               </a>
             </div>
           </div>
-          <div class="project-name">Library Management System</div>
-          <p class="project-desc">Worked in a BA-oriented IT role by performing requirement analysis, clarifying user needs, and writing user stories to guide the team during development. Also contributed directly to implementation of key system functions, showing the ability to bridge business requirements with technical execution. Team coordination, issue tracking, and source control were managed through GitHub and Jira.</p>
-          <div class="project-stack">
-            <span class="stack-chip">Requirement Analysis</span>
-            <span class="stack-chip">User Stories</span>
-            <span class="stack-chip">Feature Development</span>
-            <span class="stack-chip">Jira</span>
-            <span class="stack-chip">GitHub</span>
-          </div>
-        </div>
 
+          <div class="project-title-row">
+            <div class="project-icon" style="background:var(--blue-dim);">&#128218;</div>
+            <div>
+              <h3 class="project-name">Library Management System</h3>
+              <span class="project-context-label">Academic Project · Jan – Feb 2026</span>
+            </div>
+          </div>
+
+          <div class="project-sections">
+            <div class="project-detail-block">
+              <div class="project-detail-label">Project Overview</div>
+              <p>Software solution addressing core library administration workflows—book catalog management, reader management, book searching, and borrowing/returning operations—defined through BA specifications before coding.</p>
+            </div>
+
+            <div class="project-detail-block">
+              <div class="project-detail-label">My Responsibilities</div>
+              <ul class="project-bullets">
+                <li>Analyzed business requirements for core library functions to clarify workflows and user needs before development.</li>
+                <li>Translated functional needs into detailed <strong>User Stories</strong> and <strong>Functional Specifications</strong> to guide team implementation.</li>
+                <li>Implemented full-stack web features in PHP (MVC), MySQL, HTML, CSS, and JavaScript, fully meeting instructor requirements.</li>
+              </ul>
+            </div>
+
+            <div class="project-detail-block">
+              <div class="project-detail-label">BA Deliverables</div>
+              <p>Core library requirement analysis, User Stories, Functional Specifications, and Jira-tracked implementation backlog.</p>
+            </div>
+          </div>
+
+          <div class="project-footer">
+            <div class="project-stack">
+              <span class="stack-chip stack-chip--ba">Requirement Analysis</span>
+              <span class="stack-chip stack-chip--ba">User Stories</span>
+              <span class="stack-chip stack-chip--ba">Functional Specs</span>
+              <span class="stack-chip">PHP (MVC)</span>
+              <span class="stack-chip">MySQL</span>
+              <span class="stack-chip">Jira</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/ThuyTrang27/library_management_project" target="_blank" rel="noopener noreferrer" class="inline-action-link">
+                <i class="fa-brands fa-github"></i> Repository
+              </a>
+            </div>
+          </div>
+        </article>
 
       </div>
+
+      <!-- Other / Supplementary Projects -->
+      <div class="other-projects-wrap reveal">
+        <div class="skill-cat-label">Other Projects</div>
+        <div class="other-projects-grid">
+
+          <!-- TAV Official Website -->
+          <article class="other-project-card">
+            <div class="other-project-head">
+              <div>
+                <h3 class="other-project-name">TAV Official Website</h3>
+                <div class="other-project-meta">Business Analyst &amp; UI Designer Intern · TAV · Aug 2026</div>
+              </div>
+              <div class="project-links">
+                <a href="https://tav-figma.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="Live Demo" aria-label="TAV Official Website Live Demo">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <a href="https://github.com/congviet2201/TAV-Figma" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="GitHub Repository" aria-label="TAV Official Website GitHub">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+            </div>
+            <p class="other-project-desc">Conducted UI/UX research and designed a complete website prototype in Figma to improve brand identity and navigation, delivering page designs that met all stakeholder requirements.</p>
+            <div class="project-stack">
+              <span class="stack-chip stack-chip--ba">UI/UX Research</span>
+              <span class="stack-chip stack-chip--ba">Prototyping</span>
+              <span class="stack-chip">Figma</span>
+              <span class="stack-chip">GitHub</span>
+            </div>
+          </article>
+
+          <!-- Room Rental Search -->
+          <article class="other-project-card">
+            <div class="other-project-head">
+              <div>
+                <h3 class="other-project-name">Room Rental Search</h3>
+                <div class="other-project-meta">Data Analysis &amp; Feature Prioritization · Academic Project · Oct – Nov 2025</div>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/congviet2201/SQL---ROOM-RENTAL-SEARCH" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="GitHub Repository" aria-label="Room Rental Search GitHub">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+            </div>
+            <p class="other-project-desc">Analyzed rental market data using MySQL to identify user preferences and search behaviors, generating business insights to support property search logic design and platform feature prioritization.</p>
+            <div class="project-stack">
+              <span class="stack-chip stack-chip--ba">Data Analysis</span>
+              <span class="stack-chip stack-chip--ba">BA Insights</span>
+              <span class="stack-chip">MySQL</span>
+              <span class="stack-chip">GitHub</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
     </div>
   </section>
 
+  <!-- ============================================================
+       BA DOCUMENTATION & DELIVERABLES (VTI ACADEMY FINAL PROJECT)
+  ============================================================ -->
+  <section id="ba-documentation" class="section">
+    <div class="container">
+      <span class="tag reveal">BA Documentation &amp; Deliverables</span>
+      <h2 class="section-title reveal">Real BA <span>Artifacts &amp; Specifications</span></h2>
+      <p class="section-sub reveal">Authentic business analysis deliverables produced during my IT Business Analyst course at VTI Academy — available to preview directly as PDF or download in original format.</p>
+
+      <!-- Featured Capstone Highlight: VTI Academy Final Project -->
+      <div class="capstone-banner reveal">
+        <div class="capstone-header">
+          <div>
+            <span class="context-pill context-pill--coursework"><i class="fa-solid fa-graduation-cap"></i> VTI Academy – IT Business Analyst Final Project (Coursework)</span>
+            <h3 class="capstone-title">AI Interview Platform</h3>
+            <p class="capstone-subtitle">One-way asynchronous online pre-screening interview platform with AI-assisted rubric evaluation</p>
+          </div>
+          <div class="capstone-meta-box">
+            <div><span>Team:</span> Group 2 – VTI Academy (Châu Bảo &amp; Đoàn Công Việt)</div>
+            <div><span>Updated:</span> 12/11/2026 (Post-Mentor Review)</div>
+            <div><span>Docs:</span> BRD-AIIP-G2-001 (v1.1) &amp; SRS-AIIP-G2-001 (v1.0)</div>
+          </div>
+        </div>
+
+        <div class="capstone-grid">
+          <div class="capstone-info-block">
+            <h4>Project Overview &amp; Business Problem</h4>
+            <p>
+              Designed for recruitment teams whose CVs are pre-screened externally and who need a structured first-round screening workflow. Addresses manual interview coordination and result consolidation (BP-01), inconsistent scoring across candidates (BP-02), fragmented invitation tracking (BP-03), lack of transparency/human control over AI scores (BP-04), personal data consent &amp; retention compliance (BP-05), and API cost/reliability risks (BP-06).
+            </p>
+          </div>
+          <div class="capstone-info-block">
+            <h4>My Role &amp; BA Responsibilities</h4>
+            <ul class="project-bullets">
+              <li>Co-authored the complete BRD (v1.1) and SRS (v1.0), integrating mentor evaluation feedback and 7-topic requirement clarifications.</li>
+              <li>Scoped the MVP with MoSCoW prioritization (text answers Must; voice/STT &amp; CSV import Should; video/live Out-of-Scope) and human-in-the-loop publishing controls.</li>
+              <li>Specified 17 BRs, 30 FRs, 29 Business Rules, 18 NFRs, 24 Use Cases, bilingual system messages, privacy/retention rules (90d audio / 12m answers / 24m audit logs), and BRD-to-SRS traceability.</li>
+              <li>Modeled process flow, conceptual object relationships, 3 state diagrams, Use Case diagram, role sitemap, and 19 low-fidelity wireframes.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="capstone-metrics">
+          <div class="capstone-stat"><strong>17</strong><span>Business Reqs (BR)</span></div>
+          <div class="capstone-stat"><strong>30</strong><span>Functional Reqs (FR)</span></div>
+          <div class="capstone-stat"><strong>24</strong><span>Use Cases (UC)</span></div>
+          <div class="capstone-stat"><strong>29</strong><span>Business Rules</span></div>
+          <div class="capstone-stat"><strong>18</strong><span>Verifiable NFRs</span></div>
+          <div class="capstone-stat"><strong>26</strong><span>Diagrams &amp; Wireframes</span></div>
+        </div>
+      </div>
+
+      <!-- 3 Deliverable Document Cards -->
+      <div class="doc-cards-grid">
+
+        <!-- Doc Card 1: BRD -->
+        <article class="doc-card reveal">
+          <div class="doc-card-head">
+            <div class="doc-icon blue"><i class="fa-solid fa-file-pdf"></i></div>
+            <span class="doc-code">BRD-AIIP-G2-001 · v1.1</span>
+          </div>
+          <h3 class="doc-title">Business Requirements Document (BRD)</h3>
+          <div class="doc-meta-list">
+            <div><strong>Project / Context:</strong> AI Interview Platform (VTI Academy Final Project) — defines business justification, MVP boundaries, AI governance, and personal data compliance.</div>
+            <div><strong>My Role:</strong> Co-author (Group 2: Châu Bảo &amp; Đoàn Công Việt) — revised v1.1 after mentor evaluation and stakeholder requirement clarification.</div>
+            <div><strong>Key Contents:</strong> AS-IS vs. TO-BE workflow, 9 Stakeholder groups, 6 Business Problems &amp; SMART Objectives, MoSCoW Scope, 17 BRs, 20 Business Rules, 12 Business NFRs (AI budget cap &le;$50/mo, 80% alert, retention policies), Traceability Matrix &amp; 12 Open Items.</div>
+            <div><strong>Tools:</strong> Microsoft Word (DOCX), PDF Export</div>
+          </div>
+          <div class="doc-actions">
+            <button type="button" class="btn btn-primary btn-sm doc-preview-trigger"
+              data-pdf="documents/BRD_AI_Interview_Platform_v1.1.pdf"
+              data-docx="documents/BRD_AI_Interview_Platform_v1.1.docx"
+              data-title="Business Requirements Document (BRD-AIIP-G2-001 v1.1)">
+              <i class="fa-solid fa-eye"></i> Preview PDF
+            </button>
+            <a href="documents/BRD_AI_Interview_Platform_v1.1.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Open PDF
+            </a>
+            <a href="documents/BRD_AI_Interview_Platform_v1.1.docx" download class="btn btn-outline btn-sm">
+              <i class="fa-solid fa-download"></i> DOCX
+            </a>
+          </div>
+        </article>
+
+        <!-- Doc Card 2: SRS -->
+        <article class="doc-card reveal reveal-delay-1">
+          <div class="doc-card-head">
+            <div class="doc-icon orange"><i class="fa-solid fa-file-code"></i></div>
+            <span class="doc-code">SRS-AIIP-G2-001 · v1.0</span>
+          </div>
+          <h3 class="doc-title">Software Requirements Specification (SRS)</h3>
+          <div class="doc-meta-list">
+            <div><strong>Project / Context:</strong> AI Interview Platform (VTI Academy Final Project) — translates BRD v1.1 into detailed system behavior for design, development, and UAT.</div>
+            <div><strong>My Role:</strong> Co-author (Group 2 – VTI Academy) — detailed functional specs, use cases, validation rules, error handling, and full BRD &rarr; SRS traceability.</div>
+            <div><strong>Key Contents:</strong> 30 FRs, 24 Use Cases (7 full specifications + 17 supplementary), Role Permission Matrix (Admin/Recruiter/Candidate), 29 Business Rules, 18 Verifiable NFRs, Bilingual System Messages (MSG/CF), Validation Tables &amp; Traceability Matrix.</div>
+            <div><strong>Tools:</strong> Microsoft Word (DOCX), PDF Export</div>
+          </div>
+          <div class="doc-actions">
+            <button type="button" class="btn btn-primary btn-sm doc-preview-trigger"
+              data-pdf="documents/SRS_AI_Interview_Platform_v1.0.pdf"
+              data-docx="documents/SRS_AI_Interview_Platform_v1.0.docx"
+              data-title="Software Requirements Specification (SRS-AIIP-G2-001 v1.0)">
+              <i class="fa-solid fa-eye"></i> Preview PDF
+            </button>
+            <a href="documents/SRS_AI_Interview_Platform_v1.0.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Open PDF
+            </a>
+            <a href="documents/SRS_AI_Interview_Platform_v1.0.docx" download class="btn btn-outline btn-sm">
+              <i class="fa-solid fa-download"></i> DOCX
+            </a>
+          </div>
+        </article>
+
+        <!-- Doc Card 3: Modeling Diagrams & Wireframes -->
+        <article class="doc-card reveal reveal-delay-2">
+          <div class="doc-card-head">
+            <div class="doc-icon green"><i class="fa-solid fa-diagram-project"></i></div>
+            <span class="doc-code">SRS Sections B2, B6, B7 &amp; B9</span>
+          </div>
+          <h3 class="doc-title">System Diagrams &amp; Wireframe Pack</h3>
+          <div class="doc-meta-list">
+            <div><strong>Project / Context:</strong> Visual modeling artifacts extracted directly from <em>SRS-AIIP-G2-001 v1.0</em> to align stakeholders, UX designers, developers, and QA engineers.</div>
+            <div><strong>My Role:</strong> Co-created process workflows, domain entity relationships, state lifecycles, use case diagrams, and role-based screen wireframes.</div>
+            <div><strong>Key Contents:</strong> End-to-End Process Flow (B1), Object Relationship Diagram (B2), Job / Interview / AI Evaluation State Diagrams (B3–B5), Use Case Diagram (B6), Role-Based Sitemap (B7), and 19 Low-Fidelity Wireframes (WF-01 to WF-19).</div>
+            <div><strong>Tools:</strong> UML / Flow Modeling &amp; Low-Fidelity Wireframing</div>
+          </div>
+          <div class="doc-actions">
+            <a href="#ba-visual-gallery" class="btn btn-primary btn-sm">
+              <i class="fa-solid fa-images"></i> Inspect Diagrams
+            </a>
+            <button type="button" class="btn btn-outline btn-sm doc-preview-trigger"
+              data-pdf="documents/SRS_AI_Interview_Platform_v1.0.pdf"
+              data-docx="documents/SRS_AI_Interview_Platform_v1.0.docx"
+              data-title="Software Requirements Specification – Diagrams & Wireframes">
+              <i class="fa-solid fa-file-pdf"></i> Full SRS PDF
+            </button>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Interactive Visual Preview Gallery (Authentic Extracted Diagrams & Wireframes) -->
+      <div id="ba-visual-gallery" class="diagram-gallery-wrap reveal">
+        <div class="skill-cat-label">Authentic Diagrams &amp; Wireframes Preview (Click any artifact to zoom)</div>
+        <div class="diagram-gallery-grid">
+
+          <button type="button" class="diagram-thumb" data-src="images/ba-deliverables/aiip-process-flow.jpg" data-title="Figure B1 – Proposed End-to-End Process Flow" data-caption="Swimlane workflow across Recruiter, Candidate, and AI/STT System from Job & Rubric setup to human-reviewed result publication.">
+            <div class="diagram-thumb-img">
+              <img src="images/ba-deliverables/aiip-process-flow.jpg" alt="Proposed End-to-End Process Flow diagram for AI Interview Platform" />
+            </div>
+            <div class="diagram-thumb-meta">
+              <span class="diagram-tag">Process Flow</span>
+              <div class="diagram-thumb-title">Proposed Workflow (B1)</div>
+            </div>
+          </button>
+
+          <button type="button" class="diagram-thumb" data-src="images/ba-deliverables/aiip-use-case-diagram.png" data-title="Figure B6 – System Use Case Diagram" data-caption="24 Use Cases grouped by Admin, Recruiter, Candidate, and Background System with Email, STT, and LLM external service boundaries.">
+            <div class="diagram-thumb-img">
+              <img src="images/ba-deliverables/aiip-use-case-diagram.png" alt="Use Case Diagram for AI Interview Platform" />
+            </div>
+            <div class="diagram-thumb-meta">
+              <span class="diagram-tag">UML Use Case</span>
+              <div class="diagram-thumb-title">Use Case Diagram (B6)</div>
+            </div>
+          </button>
+
+          <button type="button" class="diagram-thumb" data-src="images/ba-deliverables/aiip-object-relationship-diagram.png" data-title="Figure B2 – Conceptual Object Relationship Diagram" data-caption="Domain entities and cardinalities: User, CandidateProfile, Job, Question, Rubric/Criterion, Interview, ConsentRecord, Answer, Evaluation, FinalResult, and AuditLog.">
+            <div class="diagram-thumb-img">
+              <img src="images/ba-deliverables/aiip-object-relationship-diagram.png" alt="Conceptual Object Relationship Diagram for AI Interview Platform" />
+            </div>
+            <div class="diagram-thumb-meta">
+              <span class="diagram-tag">Data Modeling</span>
+              <div class="diagram-thumb-title">Object Relationship Diagram (B2)</div>
+            </div>
+          </button>
+
+          <button type="button" class="diagram-thumb" data-src="images/ba-deliverables/aiip-interview-state-diagram.png" data-title="Figure B4 – Interview Lifecycle State Diagram" data-caption="State transitions covering Draft, Invited, Consent Declined, Expired, In Progress, Submitted, AI Evaluating, Retry/Error Fallback, Reviewed, Finalized, and Published.">
+            <div class="diagram-thumb-img">
+              <img src="images/ba-deliverables/aiip-interview-state-diagram.png" alt="Interview Lifecycle State Diagram for AI Interview Platform" />
+            </div>
+            <div class="diagram-thumb-meta">
+              <span class="diagram-tag">State Machine</span>
+              <div class="diagram-thumb-title">Interview State Diagram (B4)</div>
+            </div>
+          </button>
+
+          <button type="button" class="diagram-thumb" data-src="images/ba-deliverables/aiip-sitemap.png" data-title="Figure B7 – Role-Based Sitemap" data-caption="Information architecture cleanly separating Admin configuration/audit screens, Candidate interview flows, and Recruiter evaluation workflows.">
+            <div class="diagram-thumb-img">
+              <img src="images/ba-deliverables/aiip-sitemap.png" alt="Role-Based Sitemap for AI Interview Platform" />
+            </div>
+            <div class="diagram-thumb-meta">
+              <span class="diagram-tag">Architecture</span>
+              <div class="diagram-thumb-title">Role-Based Sitemap (B7)</div>
+            </div>
+          </button>
+
+          <button type="button" class="diagram-thumb" data-src="images/ba-deliverables/aiip-wf02-consent.jpg" data-title="Figure B9 – Wireframe WF-02: Invitation & Data Consent" data-caption="Candidate consent screen enforcing explicit opt-in for AI evaluation and voice recording before activating an interview session (UC-003).">
+            <div class="diagram-thumb-img">
+              <img src="images/ba-deliverables/aiip-wf02-consent.jpg" alt="Wireframe WF-02 Invitation and Data Consent" />
+            </div>
+            <div class="diagram-thumb-meta">
+              <span class="diagram-tag">Wireframe</span>
+              <div class="diagram-thumb-title">WF-02: Data Consent</div>
+            </div>
+          </button>
+
+          <button type="button" class="diagram-thumb" data-src="images/ba-deliverables/aiip-wf15-rubric.jpg" data-title="Figure B22 – Wireframe WF-15: Questions & Scoring Rubric" data-caption="Recruiter interface for defining weighted evaluation criteria (1–5 scale), versioned rubrics, and reviewing AI-suggested questions from JD (UC-008, UC-009).">
+            <div class="diagram-thumb-img">
+              <img src="images/ba-deliverables/aiip-wf15-rubric.jpg" alt="Wireframe WF-15 Questions and Rubric" />
+            </div>
+            <div class="diagram-thumb-meta">
+              <span class="diagram-tag">Wireframe</span>
+              <div class="diagram-thumb-title">WF-15: Questions &amp; Rubric</div>
+            </div>
+          </button>
+
+          <button type="button" class="diagram-thumb" data-src="images/ba-deliverables/aiip-wf17-evaluation-review.jpg" data-title="Figure B24 – Wireframe WF-17: Evaluation Review & Score Adjustment" data-caption="Human-in-the-loop review screen displaying original AI scores, comments, evidence quotes, manual adjustment with mandatory reason, and re-run/manual scoring fallback (UC-015, UC-023).">
+            <div class="diagram-thumb-img">
+              <img src="images/ba-deliverables/aiip-wf17-evaluation-review.jpg" alt="Wireframe WF-17 Recruiter Evaluation and Score Adjustment" />
+            </div>
+            <div class="diagram-thumb-meta">
+              <span class="diagram-tag">Wireframe</span>
+              <div class="diagram-thumb-title">WF-17: AI Review &amp; Scoring</div>
+            </div>
+          </button>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
 
   <!-- ============================================================
        ACTIVITIES
@@ -383,95 +992,163 @@
     <div class="container">
       <span class="tag reveal">Activities</span>
       <h2 class="section-title reveal">Leadership &amp; <span>Activities</span></h2>
-      <p class="section-sub reveal">Experiences that developed my leadership, communication, teamwork, and professional mindset.</p>
+      <p class="section-sub reveal">Hands-on leadership, mentoring, and community coordination experiences that strengthened my stakeholder communication, teamwork, and ownership.</p>
 
-      <div class="projects-grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));">
+      <div class="activities-grid">
 
-        <div class="project-card reveal">
+        <article class="project-card reveal">
           <div class="project-header">
-            <div class="project-icon" style="background:rgba(168,85,247,0.12);">🌱</div>
+            <div class="project-icon" style="background:rgba(168,85,247,0.12);">&#127793;</div>
+            <span class="edu-period">Oct 2024 – Aug 2026</span>
           </div>
-          <div class="project-name">Leadership &amp; Professional Development</div>
+          <h3 class="project-name">Student Association Leader – PNV</h3>
           <div class="project-desc">
-            <strong>Business Analyst Mentee - KMS Technology Mentoring Program (4 months):</strong> Participated in a 4-month mentoring program with experts from KMS Technology, gained practical knowledge of BA processes and industry standards, and improved analytical thinking to bridge business needs with technical solutions.<br><br>
-            <strong>Student Association Leader:</strong> Led and coordinated team members to organize school activities and events while strengthening teamwork and stakeholder communication.<br><br>
-            <strong>Community Fundraising Project Leader:</strong> Planned and executed the "Sharing to Be Shared" project, successfully raised over 6 million VND, and built strategic planning and pressure-handling skills.
+            <ul class="project-bullets">
+              <li>Coordinated a team of <strong>15 members</strong> to organize the annual <strong>November 20th (Teachers' Day)</strong> event, hosting <strong>over 100 guests</strong>.</li>
+              <li>Delegated responsibilities and monitored execution progress to complete tasks assigned by the <strong>Department of Education</strong>.</li>
+            </ul>
           </div>
           <div class="project-stack">
-            <span class="stack-chip">Leadership</span>
-            <span class="stack-chip">Business Analysis</span>
+            <span class="stack-chip stack-chip--ba">Leadership</span>
+            <span class="stack-chip stack-chip--ba">Coordination</span>
+            <span class="stack-chip">Event Organization</span>
+            <span class="stack-chip">Responsibility</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal reveal-delay-1">
+          <div class="project-header">
+            <div class="project-icon" style="background:var(--blue-dim);">&#128161;</div>
+            <span class="edu-period">4 Months</span>
+          </div>
+          <h3 class="project-name">BA Mentee – KMS Technology Mentoring Program</h3>
+          <div class="project-desc">
+            <ul class="project-bullets">
+              <li>Completed a 4-month mentoring program with industry practitioners from <strong>KMS Technology</strong>.</li>
+              <li>Gained practical exposure to real-world Business Analysis processes, professional standards, and structured analytical thinking to connect business objectives with technical solutions.</li>
+            </ul>
+          </div>
+          <div class="project-stack">
+            <span class="stack-chip stack-chip--ba">Business Analysis</span>
+            <span class="stack-chip stack-chip--ba">Analytical Thinking</span>
             <span class="stack-chip">Communication</span>
+            <span class="stack-chip">Professional Growth</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal reveal-delay-2">
+          <div class="project-header">
+            <div class="project-icon" style="background:rgba(34,197,94,0.12);">&#129309;</div>
+            <span class="edu-period">Community &amp; Sports</span>
+          </div>
+          <h3 class="project-name">Community Fundraising &amp; Sports Organization</h3>
+          <div class="project-desc">
+            <ul class="project-bullets">
+              <li><strong>Community Fundraising Project Leader:</strong> Planned and executed the <em>"Sharing to Be Shared"</em> campaign, raising over <strong>6 million VND</strong> while building planning and pressure-handling skills.</li>
+              <li><strong>Sports Event Organizer &amp; Athlete:</strong> Organized the Alumni Football Tournament (schedules, budget, communications) and competed in the DNC Volleyball Tournament and local football matches.</li>
+            </ul>
+          </div>
+          <div class="project-stack">
             <span class="stack-chip">Strategic Planning</span>
-          </div>
-        </div>
-
-        <div class="project-card reveal reveal-delay-1">
-          <div class="project-header">
-            <div class="project-icon" style="background:rgba(34,197,94,0.12);">⚽</div>
-          </div>
-          <div class="project-name">Extracurricular &amp; Sports</div>
-          <div class="project-desc">
-            <strong>Sports Event Organizer:</strong> Organized the Alumni Football Tournament for students and alumni, managed schedules, budget planning, and event communication.<br><br>
-            <strong>Active Athlete (Football &amp; Volleyball):</strong> Participated in the DNC Volleyball Tournament and local football matches, gaining discipline, teamwork, and competitive spirit through training and competition.
-          </div>
-          <div class="project-stack">
-            <span class="stack-chip">Event Planning</span>
             <span class="stack-chip">Teamwork</span>
+            <span class="stack-chip">Budgeting</span>
             <span class="stack-chip">Discipline</span>
-            <span class="stack-chip">Communication</span>
           </div>
-        </div>
+        </article>
 
       </div>
     </div>
   </section>
+
   <!-- ============================================================
        CERTIFICATES
   ============================================================ -->
-  <section id="certificates" class="section" style="background: var(--bg2);">
+  <section id="certificates" class="section">
     <div class="container">
       <span class="tag reveal">Certifications</span>
-      <h2 class="section-title reveal">My <span>Achievements</span></h2>
-      <p class="section-sub reveal">Professional courses and certificates I have completed.</p>
+      <h2 class="section-title reveal">Certificates &amp; <span>Training</span></h2>
+      <p class="section-sub reveal">Verified courses and professional training supporting my Business Analysis, Agile/Scrum, and AI-assisted research capabilities.</p>
 
-      <div class="projects-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
-        
-        <!-- Cert 1 -->
-        <div class="project-card reveal">
+      <div class="certificates-grid">
+
+        <!-- Cert 1: VTI Academy IT Business Analyst (Featured) -->
+        <article class="project-card cert-card cert-card--featured reveal">
           <div class="project-header">
-            <div class="project-icon" style="background:rgba(34,187,234,0.1);">&#127942;</div>
-            <div class="project-links">
-              <a href="https://surl.lu/ucjevh" target="_blank" class="project-link-btn" title="View Certificate">
-                <i class="fa-solid fa-link"></i>
-              </a>
-            </div>
+            <div class="project-icon" style="background:var(--blue-dim);"><i class="fa-solid fa-certificate" style="color:var(--blue);"></i></div>
+            <span class="context-pill context-pill--ba">Core BA Training</span>
           </div>
-          <div class="project-name">Google AI Essentials</div>
-          <p class="project-desc">Coursera (2025)</p>
-        </div>
-
-        <!-- Cert 2 -->
-        <div class="project-card reveal reveal-delay-1">
-          <div class="project-header">
-            <div class="project-icon" style="background:rgba(34,197,94,0.1);">&#127942;</div>
-            <div class="project-links">
-              <a href="https://surl.li/zqdspn" target="_blank" class="project-link-btn" title="View Certificate">
-                <i class="fa-solid fa-link"></i>
-              </a>
-            </div>
+          <h3 class="project-name">IT Business Analyst</h3>
+          <p class="cert-issuer">VTI Academy</p>
+          <p class="cert-date"><i class="fa-regular fa-calendar"></i> Issued 11/2026</p>
+          <p class="project-desc">Completed comprehensive IT Business Analyst training culminating in the <em>AI Interview Platform</em> BRD &amp; SRS final project.</p>
+          <div class="cert-footer">
+            <a href="#ba-documentation" class="inline-action-link">
+              <i class="fa-solid fa-file-lines"></i> View Final Project Deliverables
+            </a>
           </div>
-          <div class="project-name">Agile Essentials</div>
-          <p class="project-desc">Provided by respective institution (2026)</p>
-        </div>
+        </article>
 
-        <!-- Cert 3 -->
-        <div class="project-card reveal reveal-delay-2">
+        <!-- Cert 2: Agile Principles and Scrum Roles -->
+        <article class="project-card cert-card reveal reveal-delay-1">
           <div class="project-header">
             <div class="project-icon" style="background:var(--orange-dim);">&#127942;</div>
+            <span class="cert-year">2026</span>
           </div>
-          <div class="project-name">Agile Principles and Scrum Roles</div>
-          <p class="project-desc">Provided by respective institution (2026)</p>
-        </div>
+          <h3 class="project-name">Agile Principles and Scrum Roles</h3>
+          <p class="cert-issuer">Coursera</p>
+          <p class="project-desc">Foundations of Agile product delivery, iterative backlog refinement, and cross-functional Scrum team collaboration.</p>
+        </article>
+
+        <!-- Cert 3: Agile Essentials -->
+        <article class="project-card cert-card reveal reveal-delay-2">
+          <div class="project-header">
+            <div class="project-icon" style="background:rgba(34,197,94,0.12);">&#127942;</div>
+            <div class="project-links">
+              <a href="https://surl.li/zqdspn" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="Verify Certificate" aria-label="Verify Agile Essentials Certificate">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-name">Agile Essentials</h3>
+          <p class="cert-issuer">Coursera</p>
+          <p class="cert-date"><i class="fa-regular fa-calendar"></i> 2026</p>
+          <div class="cert-footer">
+            <a href="https://surl.li/zqdspn" target="_blank" rel="noopener noreferrer" class="inline-action-link">
+              <i class="fa-solid fa-link"></i> Verify Credential
+            </a>
+          </div>
+        </article>
+
+        <!-- Cert 4: AI for Research and Insights -->
+        <article class="project-card cert-card reveal">
+          <div class="project-header">
+            <div class="project-icon" style="background:rgba(168,85,247,0.12);">&#127942;</div>
+            <span class="cert-year">2026</span>
+          </div>
+          <h3 class="project-name">AI for Research and Insights</h3>
+          <p class="cert-issuer">Coursera</p>
+          <p class="project-desc">Applying AI tools responsibly to accelerate user research synthesis, structured discovery, and analytical insights.</p>
+        </article>
+
+        <!-- Cert 5: Google AI Essentials -->
+        <article class="project-card cert-card reveal reveal-delay-1">
+          <div class="project-header">
+            <div class="project-icon" style="background:rgba(34,187,234,0.12);">&#127942;</div>
+            <div class="project-links">
+              <a href="https://surl.lu/ucjevh" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="Verify Certificate" aria-label="Verify Google AI Essentials Certificate">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-name">Google AI Essentials</h3>
+          <p class="cert-issuer">Coursera</p>
+          <p class="cert-date"><i class="fa-regular fa-calendar"></i> 2025</p>
+          <div class="cert-footer">
+            <a href="https://surl.lu/ucjevh" target="_blank" rel="noopener noreferrer" class="inline-action-link">
+              <i class="fa-solid fa-link"></i> Verify Credential
+            </a>
+          </div>
+        </article>
 
       </div>
     </div>
@@ -489,8 +1166,7 @@
 
         <div class="reveal">
           <p class="contact-intro">
-            I'm actively looking for internship opportunities as a Business Analyst.
-            Whether you have a question, an opportunity, or just want to say hi - my inbox is always open!
+            I am actively seeking an <strong>IT Business Analyst Intern</strong> opportunity where I can contribute my analytical mindset, requirements documentation skills, and technical understanding to real-world digital products. Feel free to reach out!
           </p>
 
           <div class="contact-items">
@@ -498,51 +1174,55 @@
               <div class="contact-icon blue">
                 <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
               </div>
-              <div>
+              <div class="contact-item-text">
                 <div class="contact-detail-label">Email</div>
                 <div class="contact-detail-val">viet.doan27@student.passerellesnumeriques.org</div>
               </div>
             </a>
 
-            <a href="tel:0933145794" class="contact-item">
+            <a href="tel:+84792455240" class="contact-item">
               <div class="contact-icon orange">
                 <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.78a16 16 0 0 0 6.29 6.29l1.85-1.85a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
               </div>
-              <div>
+              <div class="contact-item-text">
                 <div class="contact-detail-label">Phone</div>
-                <div class="contact-detail-val">0933 145 794</div>
+                <div class="contact-detail-val">+84 792 455 240</div>
               </div>
             </a>
 
-            <a href="https://github.com/congviet2201" target="_blank" class="contact-item">
-              <div class="contact-icon blue">
-                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
-              </div>
-              <div>
-                <div class="contact-detail-label">GitHub</div>
-                <div class="contact-detail-val">github.com/congviet2201</div>
-              </div>
-            </a>
-
-            <a href="https://www.linkedin.com/in/doancongvietba/" target="_blank" class="contact-item">
+            <a href="https://www.linkedin.com/in/doancongvietba/" target="_blank" rel="noopener noreferrer" class="contact-item">
               <div class="contact-icon green">
                 <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
               </div>
-              <div>
+              <div class="contact-item-text">
                 <div class="contact-detail-label">LinkedIn</div>
                 <div class="contact-detail-val">linkedin.com/in/doancongvietba</div>
+              </div>
+            </a>
+
+            <a href="https://github.com/congviet2201" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <div class="contact-icon blue">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </div>
+              <div class="contact-item-text">
+                <div class="contact-detail-label">GitHub</div>
+                <div class="contact-detail-val">github.com/congviet2201</div>
               </div>
             </a>
           </div>
         </div>
 
         <div class="contact-cta-box reveal reveal-delay-1">
-          <h3>Ready to collaborate? &#128640;</h3>
-          <p>I'm open to internship roles, collaborative projects, and learning opportunities. Let's build something great together.</p>
-          <a href="mailto:viet.doan27@student.passerellesnumeriques.org" class="btn btn-primary">
-            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            Send Email
-          </a>
+          <h3>Looking for an IT BA Intern?</h3>
+          <p>I am ready to contribute to requirements analysis, BA documentation, user flows, and cross-functional collaboration in a professional environment.</p>
+          <div class="contact-cta-actions">
+            <a href="mailto:viet.doan27@student.passerellesnumeriques.org" class="btn btn-primary">
+              <i class="fa-solid fa-envelope"></i> Send Email
+            </a>
+            <a href="CV_DoanCongViet.pdf" download="CV_DoanCongViet_IT_BA_Intern.pdf" class="btn btn-outline">
+              <i class="fa-solid fa-download"></i> Download CV
+            </a>
+          </div>
         </div>
 
       </div>
@@ -554,9 +1234,65 @@
   ============================================================ -->
   <footer>
     <div class="container">
-      <p>Designed &amp; Built by <span>&#272;o&#224;n C&#244;ng Vi&#7879;t</span> &copy; 2026</p>
+      <p>Đoàn Công Việt · <span>IT Business Analyst Intern</span> Portfolio &copy; 2026</p>
     </div>
   </footer>
+
+  <!-- ============================================================
+       PDF DOCUMENT PREVIEW MODAL
+  ============================================================ -->
+  <div class="modal-overlay" id="doc-modal" role="dialog" aria-modal="true" aria-labelledby="doc-modal-title" hidden>
+    <div class="modal-dialog modal-dialog--doc">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <i class="fa-solid fa-file-pdf" style="color:var(--blue);"></i>
+          <h3 id="doc-modal-title">Document Preview</h3>
+        </div>
+        <div class="modal-header-actions">
+          <a id="doc-modal-open" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-xs">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> New Tab
+          </a>
+          <a id="doc-modal-docx" href="#" download class="btn btn-outline btn-xs">
+            <i class="fa-solid fa-download"></i> DOCX
+          </a>
+          <button type="button" class="modal-close-btn" data-modal-close aria-label="Close preview">&times;</button>
+        </div>
+      </div>
+      <div class="modal-body modal-body--pdf">
+        <iframe id="doc-modal-iframe" title="BA Document PDF Viewer"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       DIAGRAM / WIREFRAME LIGHTBOX MODAL
+  ============================================================ -->
+  <div class="modal-overlay" id="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="modal-dialog modal-dialog--lightbox">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <i class="fa-solid fa-diagram-project" style="color:var(--blue);"></i>
+          <h3 id="lightbox-title">Artifact Preview</h3>
+        </div>
+        <div class="modal-header-actions">
+          <button type="button" class="btn btn-outline btn-xs" id="lightbox-prev" aria-label="Previous diagram">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <span id="lightbox-counter" class="lightbox-counter">1 / 8</span>
+          <button type="button" class="btn btn-outline btn-xs" id="lightbox-next" aria-label="Next diagram">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+          <button type="button" class="modal-close-btn" data-modal-close aria-label="Close diagram preview">&times;</button>
+        </div>
+      </div>
+      <div class="modal-body modal-body--lightbox">
+        <div class="lightbox-canvas">
+          <img id="lightbox-img" alt="BA Diagram Preview" />
+        </div>
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+      </div>
+    </div>
+  </div>
 
   <!-- ============================================================
        JAVASCRIPT
@@ -565,4 +1301,3 @@
 
 </body>
 </html>
-
