@@ -69,60 +69,26 @@ navMobile.querySelectorAll('a').forEach((a) => {
 });
 
 /* ------------------------------------------------------------------
-   TYPING EFFECT (Sub-tagline beside static IT Business Analyst Intern)
------------------------------------------------------------------- */
-const rolePhrases = [
-  'Bridging Business Needs and Technology',
-  'Requirements Analysis & BRD / SRS Modeling',
-  'Turning User Needs into Practical Software'
-];
-
-const typingEl = document.getElementById('typing-text');
-if (typingEl) {
-  let phraseIdx = 0;
-  let charIdx = rolePhrases[0].length;
-  let deleting = true;
-
-  function typeLoop() {
-    const current = rolePhrases[phraseIdx];
-    if (!deleting) {
-      typingEl.textContent = current.substring(0, charIdx + 1);
-      charIdx++;
-      if (charIdx === current.length) {
-        deleting = true;
-        setTimeout(typeLoop, 2400);
-        return;
-      }
-    } else {
-      typingEl.textContent = current.substring(0, charIdx - 1);
-      charIdx--;
-      if (charIdx === 0) {
-        deleting = false;
-        phraseIdx = (phraseIdx + 1) % rolePhrases.length;
-      }
-    }
-    setTimeout(typeLoop, deleting ? 38 : 65);
-  }
-
-  // Keep the primary title fully readable on initial load before cycling
-  setTimeout(typeLoop, 2800);
-}
-
-/* ------------------------------------------------------------------
-   SCROLL REVEAL
+   SCROLL REVEAL (respects prefers-reduced-motion)
 ------------------------------------------------------------------ */
 const reveals = document.querySelectorAll('.reveal');
-const revealObserver = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-      }
-    });
-  },
-  { threshold: 0.08, rootMargin: '0px 0px -30px 0px' }
-);
-reveals.forEach((el) => revealObserver.observe(el));
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+if (prefersReducedMotion) {
+  reveals.forEach((el) => el.classList.add('visible'));
+} else {
+  const revealObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    },
+    { threshold: 0.08, rootMargin: '0px 0px -30px 0px' }
+  );
+  reveals.forEach((el) => revealObserver.observe(el));
+}
 
 /* ------------------------------------------------------------------
    PDF DOCUMENT PREVIEW MODAL

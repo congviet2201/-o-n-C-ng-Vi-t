@@ -475,15 +475,15 @@ body::before {
 
 .hero-role {
   font-family: var(--font-display);
-  font-size: clamp(1rem, 2.1vw, 1.32rem);
+  font-size: clamp(0.96rem, 1.45vw, 1.12rem);
   font-weight: 700;
-  margin-bottom: 20px;
-  min-height: 2.2em;
+  line-height: 1.45;
+  margin-bottom: 18px;
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
-  gap: 8px;
-  animation: fadeUp 0.7s 0.2s ease both;
+  gap: 10px;
+  animation: fadeUp 0.65s 0.16s ease both;
 }
 
 .hero-role-primary {
@@ -495,40 +495,47 @@ body::before {
   font-weight: 400;
 }
 
-.hero-role-dynamic {
+.hero-role-sub {
   color: var(--text);
   font-weight: 600;
 }
 
-#typing-cursor {
-  display: inline-block;
-  width: 3px;
-  height: 1.05em;
-  background: var(--orange);
-  vertical-align: middle;
-  margin-left: 3px;
-  animation: blink 0.8s step-end infinite;
-}
-
-@keyframes blink {
-  0%, 100% { opacity: 1; }
-  50%      { opacity: 0; }
-}
-
 .hero-tagline {
-  font-size: 1.04rem;
+  font-size: 1.03rem;
   color: var(--text-muted);
-  margin-bottom: 32px;
+  margin-bottom: 22px;
   max-width: 600px;
   line-height: 1.72;
-  animation: fadeUp 0.7s 0.3s ease both;
+  animation: fadeUp 0.65s 0.24s ease both;
+}
+
+.hero-profile-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  margin-bottom: 28px;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  animation: fadeUp 0.65s 0.3s ease both;
+}
+
+.hero-profile-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.hero-profile-meta i {
+  color: var(--blue);
+  font-size: 0.85rem;
 }
 
 .hero-cta {
   display: flex;
   gap: 14px;
   flex-wrap: wrap;
-  animation: fadeUp 0.7s 0.4s ease both;
+  animation: fadeUp 0.65s 0.36s ease both;
 }
 
 .hero-image {
@@ -707,47 +714,42 @@ body::before {
 
 .about-text strong { color: var(--text); font-weight: 600; }
 
-.about-info-grid {
+.about-pillars {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px 20px;
-  margin-top: 26px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
   padding-top: 22px;
   border-top: 1.5px solid var(--border);
 }
 
-.about-info-item {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  min-width: 0;
+.about-pillar {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 14px 15px;
 }
 
-.about-info-label {
-  font-size: 0.72rem;
+.about-pillar-title {
   font-family: var(--font-display);
+  font-size: 0.78rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--text-muted);
-}
-
-.about-info-value {
-  font-size: 0.9rem;
-  font-weight: 500;
   color: var(--text);
-  overflow-wrap: anywhere;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
 }
 
-.about-info-value a {
+.about-pillar-title i {
   color: var(--blue);
-  transition: opacity var(--transition);
 }
-.about-info-value a:hover { opacity: 0.75; }
 
-.status-open {
-  color: var(--green);
-  font-weight: 600;
+.about-pillar p {
+  font-size: 0.82rem;
+  line-height: 1.5;
+  margin-bottom: 0;
+  color: var(--text-muted);
 }
 
 /* ============================================================
@@ -901,10 +903,17 @@ body::before {
   color: var(--text);
 }
 
+.tool-item-paren {
+  font-weight: 600;
+  color: var(--blue);
+  font-size: 0.82rem;
+}
+
 .tool-item-note {
   font-size: 0.8rem;
   color: var(--text-muted);
-  line-height: 1.4;
+  line-height: 1.45;
+  margin-top: 2px;
 }
 
 .tech-group {
@@ -1772,6 +1781,28 @@ body::before {
   gap: 24px;
 }
 
+.activity-lead {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+  line-height: 1.58;
+}
+
+.activity-lead strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.contact-item--static {
+  cursor: default;
+}
+
+.contact-item--static:hover {
+  transform: none;
+  color: var(--text);
+  border-color: var(--border);
+}
+
 /* ============================================================
    CERTIFICATES
 ============================================================ */
@@ -2109,6 +2140,8 @@ footer span { color: var(--blue); font-weight: 600; }
    RESPONSIVE
 ============================================================ */
 @media (max-width: 1024px) {
+  .hero-role            { flex-direction: column; align-items: flex-start; gap: 3px; }
+  .hero-role-sep        { display: none; }
   .ba-skills-grid       { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .doc-cards-grid       { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .diagram-gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -2146,7 +2179,7 @@ footer span { color: var(--blue); font-weight: 600; }
   .hero-image           { width: 132px; }
   .hero-cta             { flex-direction: column; align-items: stretch; }
   .hero-cta .btn        { width: 100%; }
-  .about-info-grid      { grid-template-columns: 1fr; }
+  .about-pillars        { grid-template-columns: 1fr; }
   .ba-skills-grid       { grid-template-columns: 1fr; }
   .diagram-gallery-grid { grid-template-columns: 1fr; }
   .certificates-grid    { grid-template-columns: 1fr; }
@@ -2157,4 +2190,17 @@ footer span { color: var(--blue); font-weight: 600; }
   .education-card       { flex-direction: column; padding: 22px 20px; }
   .modal-overlay        { padding: 10px; }
   .modal-title-group h3 { white-space: normal; font-size: 0.86rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
 }
