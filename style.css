@@ -21,8 +21,8 @@
 
   --radius:       14px;
   --radius-sm:    8px;
-  --font-display: 'Montserrat', sans-serif;
-  --font-body:    'Inter', sans-serif;
+  --font-display: 'Montserrat', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-body:    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --transition:   0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
@@ -49,6 +49,9 @@ body {
   background: var(--bg);
   color: var(--text);
   line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
   transition: background var(--transition), color var(--transition);
   overflow-x: hidden;
 }
@@ -746,8 +749,8 @@ body::before {
 }
 
 .about-pillar p {
-  font-size: 0.82rem;
-  line-height: 1.5;
+  font-size: 0.86rem;
+  line-height: 1.58;
   margin-bottom: 0;
   color: var(--text-muted);
 }
@@ -833,9 +836,9 @@ body::before {
 }
 
 .ba-skill-card p {
-  font-size: 0.86rem;
+  font-size: 0.88rem;
   color: var(--text-muted);
-  line-height: 1.55;
+  line-height: 1.58;
 }
 
 .skills-secondary-grid {
@@ -910,9 +913,9 @@ body::before {
 }
 
 .tool-item-note {
-  font-size: 0.8rem;
+  font-size: 0.84rem;
   color: var(--text-muted);
-  line-height: 1.45;
+  line-height: 1.5;
   margin-top: 2px;
 }
 
@@ -1675,9 +1678,9 @@ body::before {
   display: flex;
   flex-direction: column;
   gap: 8px;
-  font-size: 0.85rem;
+  font-size: 0.88rem;
   color: var(--text-muted);
-  line-height: 1.52;
+  line-height: 1.58;
   flex: 1;
 }
 
